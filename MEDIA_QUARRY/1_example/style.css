@@ -32,7 +32,8 @@
   }
   .hero {
     min-height: 80vh;
-    min-width: 111vw;
+    /* min-width: 111vw; */
+    width: 100%;
     /* width: 660px;
     height: 600px; */
     display: flex;
