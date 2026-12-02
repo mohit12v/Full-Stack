@@ -39,6 +39,7 @@ nav {
   height: 10vh;
   width: 100%;
   border: 2px solid black;
+  border: none;
   display: flex;
   justify-content: space-between;
   /* padding-top: 2em; */
@@ -50,7 +51,7 @@ nav {
   padding-right: 6em;
   position: fixed;
   /* background-color: #0a0f1c; */
-   backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
   background: linear-gradient(to bottom, rgba(10, 15, 28, 0.9), transparent);
 }
 .new {
@@ -72,25 +73,145 @@ nav > ul > li > a {
   align-items: center;
   overflow: hidden;
 }
-.hero-content{
-    position: absolute;
-    top: 0;
-    left: 0;
-    height: 100%;
-    width: 100%;
-    top: 27rem;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    gap: 10px;
-    font-size: 2rem;
-      line-height: 1.1;
+.hero-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  top: 27rem;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  font-size: 2rem;
+  line-height: 1.1;
 }
-.hero-btn{
-    height: 60px;
-    width: 170px;
-    border-radius: 40%;
-    background-color: #004e89;
-    border: none;
+.hero-btn {
+  height: 60px;
+  width: 170px;
+  border-radius: 40%;
+  background-color: #004e89;
+  border: none;
+}
+.hero-btn:hover {
+  background-color: #d41e1e;
+  transform: scale(1.05);
 }
 
+.features {
+  display: flex;
+  gap: 8em;
+  justify-content: center;
+  align-items: center;
+}
+.feature {
+  border: 2px solid black;
+  height: 10vh;
+  width: 20em;
+  border-radius: 1em;
+  margin-top: 1em;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  background-color: #004e89;
+  border: none;
+}
+.feature:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.feature-title {
+  padding-top: 1em;
+}
+
+.feature-icon {
+  font-size: 2rem;
+}
+.destinations {
+  gap: 2em;
+  flex-direction: column;
+  margin-top: 5em;
+}
+.section-title {
+  justify-content: center;
+  text-align: center;
+  font-size: 4rem;
+  color: #d41e1e;
+}
+.destination-grid {
+  display: flex;
+  /* width: 20%; */
+  margin-top: 5em;
+  gap: 3rem;
+  justify-content: center;
+  border-radius: 1em;
+}
+.destination-grid img {
+  height: 33em;
+  border: 2px solid red;
+  height: 52vh;
+  width: 21vw;
+  border-radius: 1em;
+  border: none;
+  transition: 1s all ease-in-out;
+}
+.destination-grid:hover {
+  transform: scale(1.04);
+}
+.overlay {
+  margin-top: -2em;
+  margin-left: 1em;
+  font-size: 1rem;
+  color: red;
+}
+.experience {
+  margin-top: 5em;
+  display: flex;
+}
+.exp-cards {
+  display: flex;
+  gap: 5em;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-left: 5em;
+  margin-top: 1rem;
+}
+.exp-1 {
+  font-size: 3rem;
+  color: #d41e1e;
+  margin-left: 5rem;
+  /* margin-top: 2em; */
+}
+.exp-2 {
+  margin-top: 1em;
+  height: 6em;
+  border: 2px solid red;
+  width: 40rem;
+  margin-left: 5rem;
+  border-radius: 1em;
+  background-color: gray;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border: none;
+}
+
+.exp-text {
+}
+.exp-card {
+  height: 10em;
+  width: 15rem;
+  border: 2px solid red;
+  border-radius: 1em;
+  align-items: center;
+  text-align: center; 
+  padding-top: 2rem;
+  background-color: gray;
+  border: none;
+}
+.exp-card-icon{
+  font-size: 3rem;
+}
