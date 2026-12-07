@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  border: 3px double black;
+  /* height: 1000px; */
+}
+
+.row {
+  border: 3px dashed rgb(56, 64, 147);
+  height: 100px;
+  width: 50%;
+}
