@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  border: 2px solid rgb(53, 30, 182);
+  height: 100px;
+}
+.row {
+  border: 2px solid rgb(44, 173, 143);
+  height: 100px;
+}
+.col {
+  border: 2px solid rgb(203, 129, 26);
+  height: 100px;
+}
+.col-1,
+.col-2,
+.col-3,
+.col-12,
+.col-4,
+.col-12 {
+  border: 2px dashed rgb(23, 106, 139);
+  /* height: 100px; */
+}
