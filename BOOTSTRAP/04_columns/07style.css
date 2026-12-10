@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  border: 2px solid black;
+}
+.col {
+  border: 2px solid rgb(130, 40, 40);
+  height: 200px;
+}
+.col-6 {
+  border: 2px solid rgb(130, 40, 40);
+  height: 200px;
+}
+.col-4 {
+  border: 2px solid rgb(130, 40, 40);
+  height: 200px;
+}
+.col-3 {
+  border: 2px solid rgb(130, 40, 40);
+  height: 200px;
+}
+.col-3 {
+  border: 2px solid rgb(130, 40, 40);
+  height: 100px;
+}
