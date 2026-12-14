@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  border: 2px solid rgb(53, 30, 182);
+}
+.row {
+  border: 2px solid rgb(44, 173, 143);
+}
+.col-12,
+.col-md-4,
+.col-lg-3,
+.col-xl-2 {
+  border: 2px solid rgb(203, 129, 26);
+}
