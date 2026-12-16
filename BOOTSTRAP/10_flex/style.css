@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  border: 5px solid black;
+}
+.row {
+  border: 5px solid rgb(53, 183, 100);
+}
+.col {
+  border: 5px solid red;
+}
+.col-3{
+  border: 2px solid blue;
+}
+.ajhgfajgf{
+    height: 240px;
+}
