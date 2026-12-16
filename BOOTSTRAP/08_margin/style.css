@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    border: 3px solid black;
+}
+.row{
+    border: 3px solid rgb(179, 40, 40);
+}
+.col-6,.col-12,.col-3,.col-10{
+    border: 3px dashed rgb(147, 47, 183);
+}
+.col{
+    border: 3px double rgb(28, 108, 58);
+}
