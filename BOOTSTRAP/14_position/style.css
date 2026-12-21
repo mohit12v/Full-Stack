@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+    border: 2px solid black;
+    height: 1900px; 
+}
+.col,.col-3,.col-4{
+    border: 2px solid rgb(206, 55, 55);
+    /* height: 300px; */
+    height: 100px;
+    
+
+}
+.row{
+    border: 2px solid rgb(206, 55, 55);
+    height: 1900px; 
+}
