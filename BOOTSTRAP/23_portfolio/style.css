@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #23272f;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+.navbar {
+  background-color: rgb(176, 172, 172);
+}
+.navbar-brand {
+  color: #0886fd;
+  font-size: 30px;
+  font-style: italic;
+}
+.nav-link {
+  color: white;
+  font-size: 20px;
+}
+.dajsg {
+  font-size: 20px;
+}
+.ahjsdgf{
+    height: 600px;
+}
